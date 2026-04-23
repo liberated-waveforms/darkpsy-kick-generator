@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "name": "template_kick",
+    "generation": 0,
+    "parents": [],
+    "timestamp": "2026-02-14T00:00:00",
+    "notes": ""
+  },
+  "pitch_envelope": {
+    "freq1": 4500.0,
+    "freq2": 2250.0,
+    "freq3": 1125.0,
+    "freq4": 562.5,
+    "freq5": 300.0,
+    "freq6": 180.0,
+    "freq7": 100.0,
+    "freq8": 40.0
+  },
+  "time_envelope": {
+    "time1": 0.0,
+    "time2": 2.0,
+    "time3": 5.0,
+    "time4": 10.0,
+    "time5": 18.0,
+    "time6": 32.0,
+    "time7": 55.0,
+    "time8": 70.0
+  },
+  "drive_envelope": {
+    "drive1": 1.15,
+    "drive2": 1.15,
+    "drive3": 1.15,
+    "drive4": 1.15,
+    "drive5": 1.15,
+    "drive6": 1.15,
+    "drive7": 1.15,
+    "drive8": 1.15
+  },
+  "circuit_blends": [
+    {"tanh": 1.0, "amount": 1.0},
+    {"tanh": 1.0, "amount": 1.0},
+    {"tanh": 1.0, "amount": 0.5},
+    {"tanh": 1.0, "amount": 0.2},
+    {"tanh": 1.0, "amount": 0.0}
+  ],
+  "amplitude_envelope": {
+    "hold_ms": 164.0,
+    "decay_ms": 43.0
+  },
+  "synthesis": {
+    "noise_mix": 0.0,
+    "volume_db": -6.0,
+    "interpolation": "mixed"
+  }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.wav
+kicks/
+gen_*/
+*.egg-info/
+.env
+venv/
